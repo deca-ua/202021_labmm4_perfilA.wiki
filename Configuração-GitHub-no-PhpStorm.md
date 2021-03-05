@@ -13,7 +13,7 @@ Se tiver um projeto aberto é recomendado fechá-lo para voltar à janela inicia
 Nas opções de novo projeto escolha a opção "Get from Version Control"->"git"
 Configurar o acesso ao GitHub de acordo com as instruções. 
 * Deve escolher a opção de **autenticação por "password"** e **criar uma conta no GitHub** para inserir na janela apresentada pelo PhpStorm
-* Na janela de "Clone Repository" introduza o URL https://github.com/deca-ua/201920_labmm4_perfilA
+* Na janela de "Clone Repository" introduza o URL https://github.com/deca-ua/202021_labmm4_perfilA
 * Escolha a pasta local no seu computador em "Parent Directory" e mantenha o valor por defeito para o "Directory Name"
 * Termine o processo escolhendo a opção "Clone"
 
