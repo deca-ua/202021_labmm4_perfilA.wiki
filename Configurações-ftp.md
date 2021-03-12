@@ -1,5 +1,6 @@
 # Servidor da UC
-Para os exercícios práticos desta UC, cada estudante tem acesso a uma conta num servidor Web que está alojado no datacenter da UA: labmm.clients.ua.pt
+Para os exercícios práticos desta UC, cada estudante tem acesso a uma conta num servidor Web que está alojado no datacenter da UA: https://labmm.clients.ua.pt
+
 Este servidor só está acessível a partir da rede interna da UA. Se está a trabalhar fora da Eduroam, para aceder ao servidor é necessário ativar o acesso VPN da UA. Caso não tenha o serviço disponível, os STIC explicam como ativar em https://www.ua.pt/pt/stic/teletrabalho_vpn
 
 # Instruções para configuração FTP com PhpStorm
