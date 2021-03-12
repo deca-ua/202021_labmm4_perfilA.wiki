@@ -5,11 +5,11 @@ Este servidor só está acessível a partir da rede interna da UA. Se está a tr
 
 # Instruções para configuração FTP com PhpStorm
 Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Configuration)
-* Clicar em ADD (+) -> Nome de identificação do servidor (Por exemplo, "Lab4"). Deve manter o tipo de acesso como "FTPS"
+* Clicar em ADD (+) -> Nome de identificação do servidor (Por exemplo, "Lab4"). Deve manter o tipo de acesso como "FTP"
 
 ## Separador Connection:
 * Host: labmm.clients.ua.pt
-* User name e Password: credenciais privadas de acesso ftp fornecidas pelos docentes
+* User name e Password: credenciais privadas de acesso FTP fornecidas pelos docentes (login e password)
 * Root path: /[login] (pode clicar no botão "Autodetect", para preenchimento automático)
 * Web server root URL: http://labmm.clients.ua.pt/deca_20L4/[login]
 * URL a introduzir no browser: http://labmm.clients.ua.pt/deca_20L4/[login]
@@ -21,4 +21,4 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
 * Web path on server: /
 
 # Instruções para configuração FTP com Visual Studio Code
-...
+Brevemente disponíveis
