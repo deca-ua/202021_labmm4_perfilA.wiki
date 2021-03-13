@@ -3,6 +3,8 @@ Para os exercícios práticos desta UC, cada estudante tem acesso a uma conta nu
 
 Este servidor só está acessível a partir da rede interna da UA. Se está a trabalhar fora da Eduroam, para aceder ao servidor é necessário ativar o acesso VPN da UA. Caso não tenha o serviço disponível, os STIC explicam como ativar em https://www.ua.pt/pt/stic/teletrabalho_vpn
 
+***
+
 # Instruções para configuração FTP com PhpStorm
 Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Configuration)
 * Clicar em ADD (+) -> Nome de identificação do servidor (Por exemplo, "Lab4"). Deve manter o tipo de acesso como "FTP"
@@ -20,5 +22,22 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
 * Deployment path on server: /
 * Web path on server: /
 
+***
+
 # Instruções para configuração FTP com Visual Studio Code
-Brevemente disponíveis
+1. Instalar extensão para suporte do FTP/SFTP
+2. Aceder ao menu “Extensões”
+3. Pesquisar por “sftp”
+4. Instalar a extensão “sftp” da “liximomo”
+5. Seguir as instruções de configuração e adicionar os seguintes dados, alterando os “?” para a sua conta de utilizador:
+`{`
+    `"name": "labmm server",`
+    `"host": "labmm.clients.ua.pt",`
+    `"protocol": "ftp",`
+    `"port": 21,`
+    `"username": "deca_20TDI??",`
+    `"password": "???????",`
+    `"remotePath": "/deca_20TDI??",`
+    `"uploadOnSave": true`
+`}`
+6. Na barra do lado esquerdo do VSCode deve ter um novo ícone para a extensão “SFTP”. Verifique se consegue ligar ao servidor definido anteriormente.
