@@ -35,9 +35,9 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
     `"host": "labmm.clients.ua.pt",`\
     `"protocol": "ftp",`\
     `"port": 21,`\
-    `"username": "deca_20TDI??",`\
+    `"username": "deca_20L4_??",`\
     `"password": "???????",`\
-    `"remotePath": "/deca_20TDI??",`\
+    `"remotePath": "/deca_20L4_??",`\
     `"uploadOnSave": true`\
 `}`\
 6. Na barra do lado esquerdo do VSCode deve ter um novo ícone para a extensão “SFTP”. Verifique se consegue ligar ao servidor definido anteriormente.
