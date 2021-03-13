@@ -30,8 +30,8 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
 3. Pesquisar por “sftp”
 4. Instalar a extensão “sftp” da “liximomo”
 5. Seguir as instruções de configuração e adicionar os seguintes dados, alterando os “?” para a sua conta de utilizador:
-`{  
-    "name": "labmm server",  
+'{\  
+    "name": "labmm server",\
     "host": "labmm.clients.ua.pt",  
     "protocol": "ftp",  
     "port": 21,  
