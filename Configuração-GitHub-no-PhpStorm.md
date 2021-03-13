@@ -28,6 +28,7 @@ Partindo da janela "Welcome to PhpStorm":
 * Abra o pdf que se encontra na pasta "originais/p_01_git_ftp"
 * Siga as instruções do primeiro exercício prático da UC e bom trabalho!
 
+***
 
 ## Instruções para configuração Git com Visual Studio Code
 1. Depois de abrir o VS Code, no ecrã de boas vindas, na secção start, clique em clone repository
