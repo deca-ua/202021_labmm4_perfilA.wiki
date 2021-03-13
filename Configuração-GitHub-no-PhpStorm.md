@@ -35,7 +35,7 @@ Partindo da janela "Welcome to PhpStorm":
 2. Na barra de topo aparecerá uma caixa de texto para colocar o repositório.
 3. Selecione "Clone from GitHub".
 4. Poderá também aceder a esta opção na barra lateral esquerda do VS Code, no terceiro botão, denominado "Source Control".
-5. Deverá aparecer um ecrã de autorização para acesso ao GitHub. Deverá autorizar.
+5. Deverá aparecer um ecrã de autorização para acesso ao GitHub. Clique em "autorizar".
 6. De seguida abra o URL e copie o token de autorização.
 7. Agora no VS Code, na barra de repositórios no topo, coloque o repositório do GitHub (https://github.com/deca-ua/202021_labmm4_perfilA) e clique no enter.
 8. Selecione a pasta local onde pretende clonar o repositório. 
