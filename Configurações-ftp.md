@@ -32,7 +32,7 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
 5. Depois de instalar a extensão deve verificar as instruções disponíveis em https://marketplace.visualstudio.com/items?itemName=liximomo.sftp
 6. Resumidamente, para adicionar o suporte de FTP a uma pasta/projeto, depois de abrir a pasta no VSCode deve abrir a janela de comandos do VSCode (Ctrl+Shift+P em Windows/Linux ou Cmd+Shift+P no Mac) e executar o comando ´SFTP: config´
 7. Na zona de ficheiros do projeto deve ter visível uma nova pasta ´.vscode´, com o ficheiro ´sftp.json´
-5. Abra o ficheiro JSON e utilize a configuração seguinte, alterando os “?” para a sua conta de utilizador:\
+8. Abra o ficheiro JSON e utilize a configuração seguinte, alterando os “?” para a sua conta de utilizador:\
 `{`\
     `"name": "labmm server",`\
     `"host": "labmm.clients.ua.pt",`\
@@ -43,4 +43,4 @@ Para configurar o FTP no PhpStorm deverá aceder a (Tools- > Deployment-> Config
     `"remotePath": "/deca_20L4_??",`\
     `"uploadOnSave": true`\
 `}`\
-6. Na barra do lado esquerdo do VSCode deve ter um novo ícone para a extensão “SFTP”. Verifique se consegue ligar ao servidor definido anteriormente.
+9. Na barra do lado esquerdo do VSCode deve ter um novo ícone para a extensão “SFTP”. Verifique se consegue ligar ao servidor definido anteriormente.
