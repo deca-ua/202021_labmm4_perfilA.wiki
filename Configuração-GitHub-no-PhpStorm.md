@@ -31,13 +31,13 @@ Partindo da janela "Welcome to PhpStorm":
 ***
 
 ## Instruções para configuração Git com Visual Studio Code
-1. Abra o VS Code. Depois, no ecrã de boas vindas, na secção start, clique em clone repository.
+1. Abra o VS Code. Depois, no ecrã de Boas Vindas, na secção start, clique em "clone repository".
 2. Na barra de topo aparecerá uma caixa de texto para colocar o repositório.
-3. Selecione Clone from GitHub.
-4. Poderá tb aceder a esta opção na barra lateral do VS Code, no terceiro botão, denominado Source Control.
+3. Selecione "Clone from GitHub".
+4. Poderá também aceder a esta opção na barra lateral esquerda do VS Code, no terceiro botão, denominado "Source Control".
 5. Deverá aparecer um ecrã de autorização para acesso ao GitHub. Deverá autorizar.
-6. De seguida deverá abrir o URL e copiar o token de autorização.
-7. Agora no VS Code deverá, na barra de repositórios no topo colocar o repositório do GitHub (https://github.com/deca-ua/202021_labmm4_perfilA) e dar enter.
-8. Deverá selecionar a pasta local onde pretende clonar o repositório. 
-9. Agora deverá clicar em abrir. 
+6. De seguida abra o URL e copie o token de autorização.
+7. Agora no VS Code, na barra de repositórios no topo, coloque o repositório do GitHub (https://github.com/deca-ua/202021_labmm4_perfilA) e clique no enter.
+8. Selecione a pasta local onde pretende clonar o repositório. 
+9. Clique em abrir. 
 10. Se o processo correr bem deverá ver as pastas do repositório. 
